@@ -13,25 +13,15 @@
     ],
     "experiences": [
         {
-            "id": "exp-1",
-            "company": "Modus",
-            "position": "Software Engineer (Junior)",
-            "duration": "Mar 2019 - Nov 2020",
+            "id": "exp-4",
+            "company": "Novibet",
+            "position": "Software Engineering Team Leader",
+            "duration": "Jun 2025 - Present",
             "description": [
-                "Maintenance and development of WPF Desktop App using the MVVM design pattern.​",
-                "Design and implementation of relational databases.",
-                "Development of Windows services to handle background tasks, and Winforms (C#) apps to monitor and control them.",
-                "Creating and maintaining Linux system."
-            ]
-        },
-        {
-            "id": "exp-2",
-            "company": "Modus",
-            "position": "Software Engineer",
-            "duration": "Aug 2021 - Jun 2022",
-            "description": [
-                "Porting existing c++ legacy code to, and development of .net core service using microservices architecture.",
-                "Winforms (C#) apps and services to migrate client data."               
+                "Leading a .NET-based microservices architecture, applying Domain-Driven Design (DDD) for new and existing systems.",
+                "Designing and implementing core domain models, event-driven workflows, and distributed systems.",
+                "Overseeing the development of high-performance backend services in .NET.",
+                "Guiding the team on clean architecture, CQRS, and scalable microservice patterns."
             ]
         },
         {
@@ -45,15 +35,25 @@
             ]
         },
         {
-            "id": "exp-4",
-            "company": "Novibet",
-            "position": "Software Engineering Team Leader",
-            "duration": "Jun 2025 - Present",
+            "id": "exp-2",
+            "company": "Modus",
+            "position": "Software Engineer",
+            "duration": "Aug 2021 - Jun 2022",
             "description": [
-                "Leading a .NET-based microservices architecture, applying Domain-Driven Design (DDD) for new and existing systems.",
-                "Designing and implementing core domain models, event-driven workflows, and distributed systems.",
-                "Overseeing the development of high-performance backend services in .NET.",
-                "Guiding the team on clean architecture, CQRS, and scalable microservice patterns."
+                "Porting existing c++ legacy code to, and development of .net core service using microservices architecture.",
+                "Winforms (C#) apps and services to migrate client data."               
+            ]
+        },
+        {
+            "id": "exp-1",
+            "company": "Modus",
+            "position": "Software Engineer (Junior)",
+            "duration": "Mar 2019 - Nov 2020",
+            "description": [
+                "Maintenance and development of WPF Desktop App using the MVVM design pattern.​",
+                "Design and implementation of relational databases.",
+                "Development of Windows services to handle background tasks, and Winforms (C#) apps to monitor and control them.",
+                "Creating and maintaining Linux system."
             ]
         }
     ],
@@ -86,11 +86,11 @@
     "skills": [
         {
             "title": "Proficient",
-            "tools": ["C#","Object oriented programming",".Net 6",".Net 7",".Net Framework",".Net Core","SQL","Back-end engineering","Winforms","WPF"]
+            "tools": ["C#","Object oriented programming",".Net 5-8",".Net Framework",".Net Core","SQL","Back-end engineering","Winforms","WPF"]
         },
         {
             "title": "Advanced",
-            "tools": ["Software Architecture","Domain Driven Design","Microservices", "Design patterns","Grafana","Prometheus","NGINX","Reverse-Proxy","Docker","ELK","UML","Full-stack development","Angular","Typescript","Javascript", "Java","REST","SOAP", "Linux", "Git", "Unity3D", "HTML/CSS"]
+            "tools": ["Software Architecture","Domain Driven Design","Microservices","CQRS","Kafka","RabbitMQ","Redis","AI-assisted development", "Design patterns","Grafana","Prometheus","NGINX","Reverse-Proxy","Docker","ELK","UML","Full-stack development","Angular","Typescript","Javascript", "Java","REST","SOAP", "Linux", "Git", "Unity3D", "HTML/CSS"]
         },
         {
             "title": "Intermediate",
