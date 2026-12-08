@@ -19,8 +19,8 @@
             "AI content workflows"
         ],
         "description": "A budgeting app for couples that splits shared costs by income and tells each partner who owes whom. It works offline with no sign-up, and syncs through a Google Sheet in the couple's own Drive when they choose to share it. It features home-screen widgets, automatic expense tracking from payment notifications on Android, reports, and English and Greek support. AI flows are part of the project, from AI-assisted development to an AI-driven pipeline for producing its marketing videos.",
-        "image": "/assets/featured-projects/happycouple.jpg",
-        "jpg": "/assets/featured-projects/happycouple.jpg"
+        "image": "assets/featured-projects/happycouple.jpg",
+        "jpg": "assets/featured-projects/happycouple.jpg"
     },
     {
         "id": "featured-project-sportsbet",
@@ -30,8 +30,8 @@
         "github": "https://github.com/KyrXtz/SportsBet",  
         "tags": [ ".NET 7", "C#", "Domain Driven Design", "Hexagonal/Onion architecture", "Microservices", "Clean Code", "CQRS", "SOLID principles", "DRY principles", "Docker", "Kubernetes", "Autofac", "NuGet", "Metrics", "HealthChecks", "DistributedLock", "FluentValidation", "MediatR", "Polly", "AutoMapper", "Quartz", "StackExchangeRedis", "MassTransit", "NLog", "NSwag", "Swashbuckle", "Moq", "xunit", "k6"],
         "description": "SportsBet is the foundation for a dynamic backend platform that integrates provider data and statistics, delivering a user-friendly experience while remaining competitive. It's built on .NET 7, employing Hexagonal/Onion architecture with microservices. It adheres to principles from Domain Driven Design, Clean Code, and CQRS, ensuring a robust and maintainable codebase. The solution features advanced technologies like AppMetrics, Autofac, and MediatR, and supports Docker and Kubernetes for containerization. It's designed to be resilient, highly available, and scalable, with plans to harness AI for personalized recommendations.",
-        "image": "/assets/featured-projects/sportsbet.webp",
-        "jpg": "/assets/featured-projects/sportsbet.webp"
+        "image": "assets/featured-projects/sportsbet.webp",
+        "jpg": "assets/featured-projects/sportsbet.webp"
     },     
     {
         "id": "featured-project-likeable-backend",
@@ -41,8 +41,8 @@
         "github": "https://github.com/KyrXtz/LikeableBackend",
         "tags": [".NET 6", "C#", "Hexagonal/Onion architecture", "Microservices", "Domain Driven Design", "Clean Code", "CQRS", "SOLID principles", "DRY principles", "MediatR", "NLog", "FluentValidation", "Ardalis GuardClauses", "EntityFrameworkCore", "IdentityUser", "Authentication","JwtBearer", "MSSqlServer", "Swashbuckle", "Tokens"],
         "description": "LikeableBackend is a robust and efficient backend system for the Likeable concept-platform, a platform where 3D printing enthusiasts could share their creations, receive likes, favorites, and even order the creations of others. It was crafted using .NET 6 and a well-structured Hexagonal/Onion architecture with microservices at its core, leveraging key principles from Domain Driven Design, Clean Architecture, CQRS, SOLID and DRY, to ensure a maintainable and scalable codebase.",
-        "image": "/assets/featured-projects/likeablebackend.webp",
-        "jpg": "/assets/featured-projects/likeablebackend.jpeg"
+        "image": "assets/featured-projects/likeablebackend.webp",
+        "jpg": "assets/featured-projects/likeablebackend.jpeg"
     },    
     {
         "id": "featured-project-flight-services",
@@ -53,8 +53,8 @@
         "github2": "https://github.com/KyrXtz/FlightServices",
         "tags": ["Layered Architecture","AngularJS", "Java", "Spring Boot", "MySQL", "SendGrid", "AviationStack", "Docker", "REST API", "Jasmine", "Karma", "Maven", "Node.js", "Bootstrap", "Font Awesome"],
         "description": "An end-to-end flight booking and check-in system split across a frontend and backend. The frontend, FlightScanner, is an Angular-based web application allowing users to search for flights, make reservations, and complete the check-in process. The backend, FlightServices, is a Spring Boot application written in Java, which provides the API for the frontend. It interacts with databases, handles HTTP requests, and integrates with SendGrid for email notifications and AviationStack for flight data. The backend is fully dockerized, offering scalability and ease of deployment anywhere.",
-        "image": "/assets/featured-projects/flightservices.webp",
-        "jpg": "/assets/featured-projects/flightservices.jpeg"
+        "image": "assets/featured-projects/flightservices.webp",
+        "jpg": "assets/featured-projects/flightservices.jpeg"
     },
     {
         "id": "featured-project-iot-project",
@@ -66,8 +66,8 @@
         "tags": ["C", "Mongo DB", "ExpressJS", "AngularJS", "NodeJS", "Cloud", "Python", "Raspberry Pi", "BLE", "Hexiwear", "Fall Detection", "Statistical Algorithms", "Cusum"],
         "description": "IoT end-to-end system combining fall detection and measurement of various health characteristics using an open-source smart wearable (achieved with the implementation of sensor data algorithms and statistical analysis), transferring the data to a micro-controller (Raspberry pi) for processing ,recording in databases, taking action when needed, and displaying it in a user friendly way on a web-platform.",
         "readMore": "http://artemis.cslab.ece.ntua.gr:8080/jspui/bitstream/123456789/17125/1/%ce%b4%ce%b9%cf%80%ce%bb%cf%89%ce%bc%ce%b1%cf%84%ce%b9%ce%ba%ce%ae%20%ce%b5%cf%81%ce%b3%ce%b1%cf%83%ce%af%ce%b1.pdf",
-        "image": "/assets/featured-projects/iot.webp",
-        "jpg": "/assets/featured-projects/iot.jpeg"
+        "image": "assets/featured-projects/iot.webp",
+        "jpg": "assets/featured-projects/iot.jpeg"
     },
     {
         "id": "featured-project-mybudget",
@@ -78,8 +78,8 @@
         "app": "",
         "github": "https://github.com/KyrXtz/myBudget",
         "description": "Cross platform mobile app, for tracking daily expenses and giving budget suggestions based on them. Features expansive widget but also in-app functionality, like automations of fixed costs and incomes, savings tabs, custom expense categories and more.",
-        "image": "/assets/featured-projects/mybudget.webp",
-        "jpg": "/assets/featured-projects/mybudget.jpeg"
+        "image": "assets/featured-projects/mybudget.webp",
+        "jpg": "assets/featured-projects/mybudget.jpeg"
     },
     {
         "id": "featured-project-wordmania-leksomania",
@@ -93,7 +93,7 @@
         "github2": "https://github.com/KyrXtz/Leksomania",
         "tags": ["C#", "Unity3D", ".Net", "Mono", "Game Development"],
         "description": "A crossword game for android designed with extensibility in mind, by developing an algorithm to dynamically create levels based on a word dictionary input, meaning it can be extended in any language which uses an alphabetic writing system. Currently deployed in English (US) and Greek.",
-        "image": "/assets/featured-projects/wordmania.webp",
-        "jpg": "/assets/featured-projects/wordmania.jpeg"
+        "image": "assets/featured-projects/wordmania.webp",
+        "jpg": "assets/featured-projects/wordmania.jpeg"
     }
 ]
