@@ -4,8 +4,8 @@
         "mobile": "KC",
         "desktop": "Kyriakos Ch"
     },
-    "mainPicture": "/assets/kc.webp",
-    "mainPictureJPG": "/assets/kc.jpeg",
+    "mainPicture": "assets/kc.webp",
+    "mainPictureJPG": "assets/kc.jpeg",
     "cssVarPrefix": "kc",
     "email": "kyriakosch21@gmail.com",
     "linkedin": "https://www.linkedin.com/in/kyriakosch/",
